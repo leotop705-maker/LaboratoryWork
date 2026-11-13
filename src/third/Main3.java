@@ -6,7 +6,7 @@ public class Main3 {
     public static void main(String[] args)
     {
         int[] valuesMainTree = new int[]{19,1,6,5,2,3,4,9,7,8,12,10,15,18,23,25};
-        int[] valuesSmallTree = new int[]{1,2,3,4,5,7};
+        int[] valuesSmallTree = new int[]{1,2};
 
         int sumMain = 0;
         int sumSmall = 0;
@@ -28,6 +28,8 @@ public class Main3 {
         System.out.println("Искомое поддерево");
         smallTree.printTree();
 
-
+        TreeTravel travel = new TreeTravel();
+        Node[] array = travel.findSubTrees(mainTree.getRootNode(), smallTree.getRootNode());
+        for(int i = 0; i < travel.resultCount; i++){System.out.println(array[i].getValue());}
     }
 }

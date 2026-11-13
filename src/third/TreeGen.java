@@ -12,11 +12,8 @@ public class TreeGen
         rootNode = null;
     }
 
-    public boolean sameStructure(Node main,  Node small)
-    {
-        if (main == null && small == null) return true;
-        if (main == null || small == null) return false;
-        return sameStructure(main.leftChild, small.leftChild) && sameStructure(main.rightChild, small.rightChild);
+    public Node getRootNode() {
+        return rootNode;
     }
 
     public void insertNode(int value)
